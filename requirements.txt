@@ -1,0 +1,16 @@
+# Core
+numpy
+scipy
+pandas
+scikit-learn
+matplotlib
+joblib
+
+# Deep learning (Hybrid CNN)
+torch
+
+# Interactive demo
+gradio
+
+# Only needed for fetch_real_data.py (real Kepler/TESS data)
+lightkurve

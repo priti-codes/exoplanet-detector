@@ -1,0 +1,16 @@
+{
+  "RandomForest_Features": {
+    "accuracy": 0.8053333333333333,
+    "precision_planet": 0.8097826086956522,
+    "recall_planet": 0.7967914438502673,
+    "f1_planet": 0.8032345013477089,
+    "roc_auc": 0.8963477073614745
+  },
+  "MLP_RawFlux": {
+    "accuracy": 0.5946666666666667,
+    "precision_planet": 0.5879396984924623,
+    "recall_planet": 0.6256684491978609,
+    "f1_planet": 0.6062176165803109,
+    "roc_auc": 0.6285982478097623
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "HybridCNN": {
+    "accuracy": 0.92,
+    "precision_planet": 0.95,
+    "recall_planet": 0.8866666666666667,
+    "f1_planet": 0.9172413793103448,
+    "roc_auc": 0.9635777777777776
+  },
+  "CNN_only": {
+    "accuracy": 0.895,
+    "precision_planet": 0.9471698113207547,
+    "recall_planet": 0.8366666666666667,
+    "f1_planet": 0.8884955752212389,
+    "roc_auc": 0.9518444444444444
+  },
+  "RandomForest": {
+    "accuracy": 0.8133333333333334,
+    "precision_planet": 0.8405797101449275,
+    "recall_planet": 0.7733333333333333,
+    "f1_planet": 0.8055555555555556,
+    "roc_auc": 0.9078888888888889
+  }
+}
